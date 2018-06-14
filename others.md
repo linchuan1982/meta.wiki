@@ -56,5 +56,25 @@ linchuandeMacBook-Pro:python_code linchuan$ cd django-test/
 # python 运行shell
 DJANGO_SETTINGS_MODULE="aivideo.settings_local" python manage.py shell
 
+# zsh
+## om-my-zsh
+### 安装
+```
+git clone git://github.com/robbyrussell/oh-my-zsh.git ~/.oh-my-zsh
+cp ~/.oh-my-zsh/templates/zshrc.zsh-template ~/.zshrc
+```
+### 配置
+#### 1. alias
+'alias mysql_local_test="mysql -u root -p -h localhost -D test_db"'
+=左右不能有空格
 
+# jobs
+zsh下的jobs有看不到的，这个时候可以使用
 
+jobs    # list all jobs
+jobs -r # list running jobs
+jobs -s # list suspended jobs
+jobs -l to list PIDs and use kill command as usual.
+
+kill %jobs-number
+kill -KILL %1
