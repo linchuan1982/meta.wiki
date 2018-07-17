@@ -67,3 +67,10 @@ INSTALLED_APPS = [
 让Django检查对应appConfig的修改，生成数据库迁移的代码（规则）
 ### 4. python manage.py migrate
 应用数据库迁移
+
+## 如何快速同步线上的数据库结构
+### 1. 删除app下migrations目录下的文件
+### 2. make migrations app  
+### 3. migrate app --fake-initial
+
+`DJANGO_SETTINGS_MODULE="aivideo.settings_local" python manage.py migrate asset --fake-initial`
