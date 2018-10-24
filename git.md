@@ -1,4 +1,4 @@
-# reset checkout revert
+# reset checkout revert  
   命令 | 作用域 | 常用情景 
 - |  - |  -  
 git reset | 提交层面| 在私有分支上舍弃一些没有提交的更改  
